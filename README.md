@@ -1,0 +1,2 @@
+# snapdesk-releases
+SnapDesk installers
